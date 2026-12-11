@@ -15,6 +15,8 @@ return $config
             '@Symfony' => true,
             '@Symfony:risky' => true,
             'array_syntax' => ['syntax' => 'short'],
+            // @Symfony:risky in newer versions removes strict types; keep each file's declaration as is.
+            'declare_strict_types' => false,
             'no_useless_else' => true,
             'no_useless_return' => true,
             'ordered_imports' => true,
